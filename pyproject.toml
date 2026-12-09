@@ -1,0 +1,15 @@
+[project]
+name = "pitch-porous-carbon-ai-artifacts"
+version = "1.0.0"
+description = "Reproducible physics-informed sensitivity, uncertainty propagation, and multi-objective optimization benchmark for AI-assisted pitch-based porous carbon performance optimization."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Zizai Zhang" }
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+]

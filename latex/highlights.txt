@@ -1,0 +1,5 @@
+- Proposes a four-layer AI artifact framework for porous carbon optimization.
+- Formalizes an epistemic provenance contract with non-silent conflict retention.
+- Audits a 303-page pilot dossier (219 claims, 100% Recall@10, 5 spec conflicts).
+- Quantifies +27.0% kinetic amplification and 2.14x Damköhler error propagation.
+- Physics-constrained BO lifts feasible target-box hits 3.94x over drifted DoE.

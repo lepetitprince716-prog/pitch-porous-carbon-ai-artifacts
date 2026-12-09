@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research plan, manuscript framework, or reproducible simulation code, please cite it as below."
+title: "From Provenance Substrates to Bounded Closed-Loop Artifacts: AI-Assisted Performance Optimization for Pitch-Based Porous Carbon"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Zizai
+    affiliation: "Baowu Group"
+    orcid: "https://orcid.org/0009-0001-7878-8892"
+license: MIT
+keywords:
+  - engineering-informatics
+  - pitch-based-porous-carbon
+  - silicon-carbon-anode
+  - bayesian-optimization
+  - epistemic-provenance
+  - reactive-extrusion
+version: "1.0.0"
+date-released: "2026-12-09"
